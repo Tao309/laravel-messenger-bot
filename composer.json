@@ -1,0 +1,46 @@
+{
+    "name": "tao309/laravel-messenger-bot",
+    "description": "Multi-platform messenger bot integration for Laravel",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "ext-mbstring": "*",
+        "illuminate/cache": "^12.0",
+        "illuminate/contracts": "^12.0",
+        "illuminate/database": "^12.0",
+        "illuminate/http": "^12.0",
+        "illuminate/routing": "^12.0",
+        "illuminate/support": "^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Tao309\\MessengerBot\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Tao309\\MessengerBot\\MessengerBotServiceProvider"
+            ]
+        }
+    },
+    "keywords": [
+        "laravel",
+        "telegram",
+        "vk",
+        "messenger",
+        "bot",
+        "webhook"
+    ],
+    "support": {
+        "issues": "https://github.com/tao309/laravel-messenger-bot/issues",
+        "source": "https://github.com/tao309/laravel-messenger-bot"
+    },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/tao309/laravel-messenger-bot"
+        }
+    ]
+}
